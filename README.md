@@ -41,7 +41,20 @@ As technology evolves, so does GRC. Automation, artificial intelligence and cont
 If you think in systems, communicate well and enjoy solving problems, GRC might be exactly where you belong.
 
 ---
+## 🔄 GRC in Practice
 
+Risk management is a continuous process.
+
+```mermaid
+flowchart TD
+    A[Identify Risks] --> B[Assess & Prioritize]
+    B --> C[Implement Controls]
+    C --> D[Monitor & Evaluate]
+    D --> E[Report & Improve]
+    E --> A
+```
+
+---
 ## 📺 Content Credit
 
 Portions of this repo were informed by the work of
