@@ -1,6 +1,6 @@
 # Frameworks and Standards
 
-![Last Reviewed](https://img.shields.io/badge/Last%20Reviewed-March%202026-green)
+![Last Reviewed](https://img.shields.io/badge/Last%20Reviewed-December%202026-green)
 
 ---
 
@@ -11,7 +11,7 @@ They provide the structure that organizations use to
 build, assess, and improve their security programs.
 A GRC Analyst who understands the major frameworks
 (what they cover, how they differ, and when each
-one applies)is equipped to work effectively across
+one applies) is equipped to work effectively across
 a wide range of industries, regulatory environments,
 and organizational contexts.
 
@@ -27,16 +27,11 @@ work of a compliance professional.
 
 | File | Framework |
 |------|-----------|
-| [NIST Cybersecurity Framework](nist-csf.md) | The most widely adopted voluntary cybersecurity framework in the US |
-| [NIST SP 800-53](nist-800-53.md) | The catalog of security and privacy controls for federal systems |
-| [NIST SP 800-37](nist-800-37.md) | The Risk Management Framework — covered in depth in the RMF section |
+| [NIST Cybersecurity Framework](nist-csf.md) | A framework for managing cybersecurity risk |
+| [NIST SP 800-53](nist-800-53.md) | A catalog of security and privacy controls |
+| [NIST SP 800-37](../rmf/) | The Risk Management Framework |
 | [ISO 27001](iso-27001.md) | The international standard for information security management systems |
-| [SOC 2](soc-2.md) | The trust services criteria framework widely used in technology and SaaS |
-| [HIPAA](hipaa.md) | The federal law governing the privacy and security of health information |
-| [PCI DSS](pci-dss.md) | The payment card industry standard for organizations that handle cardholder data |
-| [FedRAMP](fedramp.md) | The federal authorization program for cloud service providers |
-| [CMMC](cmmc.md) | The Cybersecurity Maturity Model Certification for defense contractors |
-| [CIS Controls](cis-controls.md) | Practical prioritized actions for improving cybersecurity posture |
+| [SOC 2](soc-2.md) | An attestation based on the Trust Services Criteria |
 
 ---
 
@@ -47,10 +42,9 @@ who it applies to, what its core requirements are,
 how it connects to the work of a GRC Analyst, and
 how it relates to other frameworks covered in this
 section. The goal is not to reproduce the full text
-of any framework. All of the frameworks listed here
-are publicly available through their respective
-governing bodies and should always be consulted
-directly for authoritative guidance.
+of any framework. 
+
+Official publications and guidance should always be consulted directly through their respective governing bodies. Some standards may require purchased access.
 
 The goal is to build a working understanding of
 each framework that is practical, accessible, and
@@ -88,3 +82,8 @@ that satisfies multiple requirements efficiently.
 > Frameworks are updated periodically and requirements
 > evolve. Links to official sources are provided on
 > each framework page.
+
+
+---
+
+[⬅️ Back to Main Repository](../README.md)
