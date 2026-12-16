@@ -1,5 +1,7 @@
 # Cybersecurity GRC Analyst
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1500&color=2F81F7&width=500&lines=Governance.+Risk.+Compliance.;Connecting+People+and+Technology;Making+Risk+Understandable;Exploring+AI+and+Security+Automation)](https://git.io/typing-svg)
+
+
 ![Status](https://img.shields.io/badge/Status-Ongoing-yellow)
 ![Focus](https://img.shields.io/badge/Focus-GRC-blue)
 ![Last Reviewed](https://img.shields.io/badge/Last%20Reviewed-December%202026-green)
@@ -23,9 +25,6 @@ Content is written for both technical and non-technical audiences because clear 
 
 ## 📂 What's Inside
 
-| Section | Description |
-|---------|-------------|
-| [RMF — Risk Management Framework](rmf/) | All seven steps of the RMF explained practically |
 | Section | Description |
 |---------|-------------|
 | [RMF — Risk Management Framework](rmf/) | All seven steps of the RMF explained practically |
