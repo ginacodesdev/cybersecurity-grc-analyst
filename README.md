@@ -31,7 +31,13 @@ Content is written for both technical and non-technical audiences because clear 
 
 ## 💡 Why GRC
 
-GRC sits at the intersection of cybersecurity, business operations, and risk management. It is one of the most in-demand areas in the field right now and one of the most accessible entry points for people who want to work in cybersecurity without being the hands-on-keyboard technical person. If you think in systems, communicate well, and care about helping organizations stay secure and compliant. GRC might be exactly where you belong.
+GRC sits at the intersection of cybersecurity, business operations, technology and risk management.
+
+It brings together people, processes and technology to help organizations understand risk, strengthen security and make informed business decisions.
+
+As technology evolves, so does GRC. Automation, artificial intelligence and continuous monitoring are creating new opportunities to move beyond traditional compliance practices.
+
+If you think in systems, communicate well and enjoy solving problems, GRC might be exactly where you belong.
 
 ---
 
