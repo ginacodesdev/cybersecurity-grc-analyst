@@ -55,6 +55,32 @@ flowchart TD
 ```
 
 ---
+
+## 🔍 Explore GRC Concepts
+
+<details>
+<summary><b>Governance</b></summary>
+
+Establishing policies, accountability and oversight to align security with organizational objectives.
+
+</details>
+
+<details>
+<summary><b>Risk Management</b></summary>
+
+Identifying, assessing, prioritizing and managing risks that could impact an organization.
+
+</details>
+
+<details>
+<summary><b>Compliance</b></summary>
+
+Meeting applicable regulatory, legal, contractual and industry requirements.
+
+</details>
+
+---
+
 ## 📺 Content Credit
 
 Portions of this repo were informed by the work of
