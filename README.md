@@ -12,15 +12,20 @@ Content is written for both technical and non-technical audiences because clear 
 
 ---
 
-**Frameworks & Standards**
+## 🛡️ Frameworks & Standards
 
 ![NIST CSF](https://img.shields.io/badge/NIST-CSF%202.0-005A9C?style=flat-square)
 ![NIST 800-53](https://img.shields.io/badge/NIST-800--53-005A9C?style=flat-square)
 ![ISO 27001](https://img.shields.io/badge/ISO-27001-008080?style=flat-square)
-![SOC 2](https://img.shields.io/badge/SOC-Type%20II-6A5ACD?style=flat-square)
+![SOC 2](https://img.shields.io/badge/Compliance-SOC%202-6A5ACD?style=flat-square)
 
 ---
 
+## 📂 What's Inside
+
+| Section | Description |
+|---------|-------------|
+| [RMF — Risk Management Framework](rmf/) | All seven steps of the RMF explained practically |
 | Section | Description |
 |---------|-------------|
 | [RMF — Risk Management Framework](rmf/) | All seven steps of the RMF explained practically |
