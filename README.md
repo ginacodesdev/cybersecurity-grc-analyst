@@ -5,7 +5,9 @@
 ![Last Reviewed](https://img.shields.io/badge/Last%20Reviewed-March%202026-green)
 ![NIST Version](https://img.shields.io/badge/NIST-CSF%202.0-orange)
 
-Practical resources for aspiring and practicing Cybersecurity GRC Analysts. This repo covers the Risk Management Framework, remediation planning, audit readiness, compliance frameworks, and the day-to-day realities of working in GRC. Content is written to be accessible to both technical and non-technical audiences because clear communication is one of the most valuable skills in this field.
+A growing collection of cybersecurity GRC resources, framework breakdowns, practical guidance and professional insights. 
+This repository explores risk management, compliance frameworks, remediation planning and the day-to-day responsibilities of GRC professionals. 
+Content is written for both technical and non-technical audiences because clear communication is one of the most valuable skills in this field. 
 
 ---
 
@@ -20,7 +22,10 @@ Practical resources for aspiring and practicing Cybersecurity GRC Analysts. This
 
 ## 🎯 Who This Is For
 
-This repo is built for anyone who is pursuing or currently working in a Cybersecurity GRC Analyst role. Whether you are transitioning from another area of IT, studying for your first security certification, or already working in compliance and looking to sharpen your knowledge, this resource is for you. GRC is not just about checking boxes. It is about understanding risk, communicating it clearly, and helping organizations make informed decisions before something goes wrong.
+- Professionals transitioning into cybersecurity and GRC. 
+- GRC practitioners looking to strengthen their knowledge. 
+- Technical and non-technical professionals interested in risk and compliance. 
+- Anyone curious about how security supports business decisions. 
 
 ---
 
