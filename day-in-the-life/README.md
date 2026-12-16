@@ -1,6 +1,6 @@
 # Day in the Life of a GRC Analyst
 
-![Last Reviewed](https://img.shields.io/badge/Last%20Reviewed-March%202026-green)
+![Last Reviewed](https://img.shields.io/badge/Last%20Reviewed-December%202026-green)
 
 ---
 
@@ -73,14 +73,16 @@ the ability to communicate complex risk in plain
 language, and the judgment to navigate situations
 where the right answer is not always obvious.
 
-GRC is also not purely technical work. The hands-on
-keyboard configuration and engineering work belongs
-to other roles. The GRC Analyst's value is in
-understanding what controls are required, whether
-they are working, and what needs to happen when
-they are not.
+GRC is not purely technical work, but it increasingly involves technical skills such as scripting, automation, data analysis and control validation.
+
+The GRC Analyst's value is in understanding what controls are required, whether they are working, and what needs to happen when they are not.
 
 The sweet spot of GRC sits at the intersection of
 technical understanding and business communication.
 That combination is what makes a strong GRC Analyst
 genuinely valuable to any organization.
+
+
+---
+
+[⬅️ Back to Main Repository](../README.md)
