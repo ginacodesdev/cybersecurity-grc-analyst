@@ -9,18 +9,12 @@ Practical resources for aspiring and practicing Cybersecurity GRC Analysts. This
 
 ---
 
-## 📂 What's Inside
-
 | Section | Description |
 |---------|-------------|
 | [RMF — Risk Management Framework](rmf/) | All seven steps of the RMF explained practically |
 | [Day in the Life](day-in-the-life/) | What a GRC Analyst actually does day to day |
-| [Frameworks and Standards](frameworks/) | NIST, ISO 27001, SOC 2, HIPAA, FedRAMP and more |
-| [POAMs and Remediation](poams-remediation/) | How to write, manage, and track remediation plans |
-| [Audit Readiness](audit-readiness/) | Preparing for and supporting internal and external audits |
-| [GRC Tools](grc-tools/) | Overview of common GRC platforms and how they are used |
-| [Industry Trends](industry-trends/) | Proactive security, AI in GRC, and what's changing |
-| [Resources](resources/) | Videos, courses, and learning platforms |
+| [Frameworks and Standards](frameworks/) | NIST CSF, NIST 800-53, ISO 27001 and SOC 2 |
+| [POA&Ms and Remediation](poams-remediation/) | How to write, manage and track remediation plans |
 
 ---
 
