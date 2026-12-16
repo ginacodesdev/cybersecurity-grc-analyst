@@ -1,6 +1,6 @@
 # Risk Management Framework (RMF)
 
-![Last Reviewed](https://img.shields.io/badge/Last%20Reviewed-March%202026-green)
+![Last Reviewed](https://img.shields.io/badge/Last%20Reviewed-December%202026-green)
 ![Source](https://img.shields.io/badge/Source-NIST%20SP%20800--37-blue)
 
 > 📅 Always verify against the current published version
@@ -36,7 +36,7 @@ effectively.
 | 3 | Select | Choose the appropriate security controls |
 | 4 | Implement | Put the selected controls into place |
 | 5 | Assess | Verify that controls are working as intended |
-| 6 | Authorize | Obtain official approval to operate the system |
+| 6 | Authorize | Determine whether the risk of operating the system is acceptable |
 | 7 | Monitor | Continuously track and maintain security posture |
 
 ---
@@ -65,3 +65,7 @@ smoothly across every system they are responsible for.
 | [Step 5 — Assess](step-05-assess.md) | Verifying control effectiveness |
 | [Step 6 — Authorize](step-06-authorize.md) | Obtaining ATO |
 | [Step 7 — Monitor](step-07-monitor.md) | Continuous monitoring and remediation |
+
+---
+
+[⬅️ Back to Main Repository](../README.md)
