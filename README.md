@@ -1,9 +1,10 @@
 # Cybersecurity GRC Analyst
 
-![Status](https://img.shields.io/badge/Status-In%20Progress-yellow)
-![Focus](https://img.shields.io/badge/Focus-GRC%20Analyst-blue)
-![Last Reviewed](https://img.shields.io/badge/Last%20Reviewed-March%202026-green)
+![Status](https://img.shields.io/badge/Status-Ongoing-yellow)
+![Focus](https://img.shields.io/badge/Focus-GRC-blue)
+![Last Reviewed](https://img.shields.io/badge/Last%20Reviewed-December%202026-green)
 ![NIST Version](https://img.shields.io/badge/NIST-CSF%202.0-orange)
+
 
 A growing collection of cybersecurity GRC resources, framework breakdowns, practical guidance and professional insights. 
 This repository explores risk management, compliance frameworks, remediation planning and the day-to-day responsibilities of GRC professionals. 
